@@ -26,7 +26,7 @@ MS Access Database
 ## Application Screens
 
 ### Login Screen
-![Login](screenshots/windows/2.login_page_1.jpg)
+![Login](screenshots/windows/2. login_page_1.jpg)
 
 ### Billing Screen
 ![Billing](screenshots/windows/11.sales_1.jpg)
