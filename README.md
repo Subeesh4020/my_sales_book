@@ -26,13 +26,13 @@ MS Access Database
 ## Application Screens
 
 ### Login Screen
-![Login](screenshots/windows/2. login_page_1.jpg)
+![Login](screenshots/windows/2.%login_page_1.jpg)
 
 ### Billing Screen
-![Billing](screenshots/windows/11.sales_1.jpg)
+![Billing](screenshots/windows/11.%sales_1.jpg)
 
 ### Product Entry
-![Products](screenshots/windows/6.new_product_1.jpg)
+![Products](screenshots/windows/6.%new_product_1.jpg)
 
 More screenshots are available in the screenshots/windows folder.
 
